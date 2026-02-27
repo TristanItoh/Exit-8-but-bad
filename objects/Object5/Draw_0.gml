@@ -1,0 +1,1 @@
+draw_sprite_tiled(Sprite5, 0, bg_x, 44);

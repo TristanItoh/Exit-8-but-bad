@@ -1,0 +1,1 @@
+bg_x += bg_speed;
